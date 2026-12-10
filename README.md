@@ -29,7 +29,11 @@ Lead model developer for ACCIDDA's CDC-funded seasonal influenza scenario modeli
 
 ## COVID-19 Scenario Modeling (2026/27)
 
-Led ACCIDDA's 2026/27 COVID-19 Scenario Modeling Hub submission.
+Led ACCIDDA's Round 20 (2026–27) COVID-19 Scenario Modeling Hub submission, including migrating the legacy model to op_system and FlepiMoP2.
+
+## Diphtheria Outbreak-Response Vaccination (2026)
+
+Lead modeler on a Johns Hopkins IVAC analysis, led by Shaun Truelove and conducted in collaboration with WHO, that compared 84 outbreak-response vaccination strategies across multiple countries and district-level risk settings. The modeling was presented to WHO's Strategic Advisory Group of Experts on Immunization (SAGE) and informed its October 2026 recommendations. [IVAC describes the analysis and recommendations](https://publichealth.jhu.edu/ivac/2026/ivac-researchers-inform-global-guidance-for-diphtheria-outbreak-prevention). Working model materials remain private.
 
 ## Hib Vaccination Modeling (Current)
 
@@ -54,7 +58,7 @@ The packages separate model specification, numerical simulation, inference and r
 
 <!-- software-release:vbpca_py:start -->
 
-Public beta release: [v0.4.12 on PyPI](https://pypi.org/project/vbpca-py/0.4.12/). Cite the [v0.4.12 archive](https://doi.org/10.5281/zenodo.23566480); the [concept DOI](https://doi.org/10.5281/zenodo.19389250) covers all archived versions.
+Public beta release: [v0.5.0 on PyPI](https://pypi.org/project/vbpca-py/0.5.0/). Cite the [v0.5.0 archive](https://doi.org/10.5281/zenodo.23602828); the [concept DOI](https://doi.org/10.5281/zenodo.19389250) covers all archived versions.
 
 <!-- software-release:vbpca_py:end -->
 
@@ -64,7 +68,7 @@ Variational Bayesian PCA for incomplete cultural, genetic, and survey data. The 
 
 <!-- software-release:op_engine:start -->
 
-Public alpha release: [v0.8.0 on PyPI](https://pypi.org/project/op-engine/0.8.0/). [Citation metadata](https://github.com/ACCIDDA/op_engine/blob/v0.8.0/CITATION.cff).
+Public alpha release: [v0.9.1 on PyPI](https://pypi.org/project/op-engine/0.9.1/). Cite the [v0.9.1 archive](https://doi.org/10.5281/zenodo.23606247); the [concept DOI](https://doi.org/10.5281/zenodo.23604858) covers all archived versions.
 
 <!-- software-release:op_engine:end -->
 
@@ -74,7 +78,7 @@ Framework-independent numerical core for structured-field, nonlocal, compartment
 
 <!-- software-release:op_system:start -->
 
-Public alpha release: [v0.9.0 on PyPI](https://pypi.org/project/op-system/0.9.0/). [Citation metadata](https://github.com/ACCIDDA/op_system/blob/v0.9.0/CITATION.cff).
+Public alpha release: [v0.10.0 on PyPI](https://pypi.org/project/op-system/0.10.0/). Cite the [v0.10.0 archive](https://doi.org/10.5281/zenodo.23604813); the [concept DOI](https://doi.org/10.5281/zenodo.23604812) covers all archived versions.
 
 <!-- software-release:op_system:end -->
 
@@ -118,7 +122,7 @@ Investigates how many latent dimensions an incomplete dataset can support, using
 
 <!-- software-release:flepimop2:start -->
 
-Public alpha release: [v0.3.0 on PyPI](https://pypi.org/project/flepimop2/0.3.0/). The [Zenodo concept record](https://doi.org/10.5281/zenodo.19672076) exists; a release-specific v0.3.0 archive has not yet been verified.
+Public alpha release: [v0.3.0 on PyPI](https://pypi.org/project/flepimop2/0.3.0/). Cite the [v0.3.0 archive](https://doi.org/10.5281/zenodo.20649548); the [concept DOI](https://doi.org/10.5281/zenodo.19672076) covers all archived versions.
 
 <!-- software-release:flepimop2:end -->
 
